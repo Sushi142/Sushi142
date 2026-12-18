@@ -1,16 +1,25 @@
-## Hi there 👋
+# Yo, I'm Sushi142 👋
 
-<!--
-**Sushi142/Sushi142** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer · Building tools I wish existed
 
-Here are some ideas to get you started:
+> Hi everyone! I'm an iOS developer who enjoys violin. Native Estonian, conversational Hungarian. Thinking in systems. 🎯
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I build with:** JavaScript, Scala, Perl, TypeScript, Rust & WebAssembly, Bash
+
+### A few things about me
+
+- 🌱 Learning Russian and Swedish
+- 🔭 Currently building a static site generator
+- ⚡ Loves climbing and plants
+
+### These days
+
+- 🧪 Exploring clean code
+- 🔨 Building a browser extension
+- 📚 Learning Kotlin and Dart
+
+_Happy coding!_
+
+---
+
+_Talk is cheap. Show me the code. — Linus Torvalds_
